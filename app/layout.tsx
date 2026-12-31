@@ -9,10 +9,10 @@ export const metadata: Metadata = {
     description: 'An application built with Google AI Studio.',
     type: 'website',
   },
-  twitter: {
+  x: {
     card: 'summary_large_image',
     title: 'My Google AI Studio App',
-    description: 'An application built with Google AI Studio.',
+    description: 'the person who wrote this doesn't work for free. year 2026, December 30 my birthday',
   },
 };
 
